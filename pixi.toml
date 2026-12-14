@@ -13,3 +13,11 @@ python = "*"
 podman = "*"
 buildah = "*"
 skopeo = "*"
+
+[tasks]
+doctor = "python ./build.py doctor"
+podman-smoke = "podman run --rm docker.io/library/alpine true"
+
+[tasks.build]
+args = [{ arg = "image", default = "bazzite" }]
+cmd = "python ./build.py build --image {{ image }}"
