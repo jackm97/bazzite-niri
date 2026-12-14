@@ -29,6 +29,11 @@ dnf5 -y swap --allowerasing \
 echo "    Swapping wireplumber → terra-wireplumber..."
 dnf5 -y swap --allowerasing --repo terra-extras wireplumber terra-wireplumber
 
+if [[ "${BASE_IMAGE_NAME}" == "base" ]]; then
+    echo "==> Installing libical for terra-bluez-obexd..."
+    dnf5 -y install libical
+fi
+
 echo "==> Installing Terra BlueZ packages..."
 dnf5 -y install \
     --allowerasing \
