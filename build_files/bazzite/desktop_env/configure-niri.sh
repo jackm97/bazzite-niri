@@ -46,7 +46,9 @@ dnf5 -y install \
     brightnessctl \
     playerctl \
     wl-clipboard \
-    ghostty
+    ghostty \
+    tuned \
+    tuned-ppd
 
 # -- Start the Dux shell with niri for all users --
 # System-wide equivalent of `systemctl --user add-wants niri.service dms.service`.
