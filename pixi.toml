@@ -17,6 +17,7 @@ skopeo = "*"
 [tasks]
 doctor = "python ./build.py doctor"
 podman-info = "podman info"
+base-packages = '''podman run --rm ghcr.io/ublue-os/base-main:45 sh -c 'rpm -qa --qf "%{NAME}\n" | sort -u' '''
 podman-smoke = "podman run --rm docker.io/library/alpine true"
 
 [tasks.build]
