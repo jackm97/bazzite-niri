@@ -21,4 +21,4 @@ podman-smoke = "podman run --rm docker.io/library/alpine true"
 
 [tasks.build]
 args = [{ arg = "image", default = "bazzite" }]
-cmd = "python ./build.py build --image {{ image }}"
+cmd = "python ./build.py build --image {{ image }} --container-mgr buildah"
