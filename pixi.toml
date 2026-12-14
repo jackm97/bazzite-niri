@@ -1,0 +1,15 @@
+[workspace]
+name = "bazzite-niri"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+requires-pixi = ">=0.84.2"
+
+[dependencies]
+git = "*"
+gh = "*"
+just = "*"
+jq = "*"
+python = "*"
+podman = "*"
+buildah = "*"
+skopeo = "*"
