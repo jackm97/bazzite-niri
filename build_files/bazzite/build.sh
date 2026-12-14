@@ -7,7 +7,9 @@ set -xeuo pipefail
 echo "--- Starting core build ---"
 
 /ctx/bazzite/00-version-lock.sh
-/ctx/bazzite/01-copy-brew-files.sh
+if [[ "${BASE_IMAGE_NAME}" != "base" ]]; then
+    /ctx/bazzite/01-copy-brew-files.sh
+fi
 
 cp --archive --verbose --force \
     /tmp/system_files/desktop/shared/* \

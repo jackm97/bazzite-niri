@@ -175,6 +175,20 @@ IMAGES: dict[str, dict] = {
         "install_nvidia": True,
         "build_dx": True,
     },
+    "bazzite-niri": {
+        "base_image_name": "base",
+        "container_target": "bazzite",
+        "nvidia_base": "bazzite",
+        "nvidia_flavor": "nvidia-open",
+        "install_nvidia": False,
+    },
+    "bazzite-niri-nvidia": {
+        "base_image_name": "base",
+        "container_target": "bazzite",
+        "nvidia_base": "bazzite",
+        "nvidia_flavor": "nvidia-open",
+        "install_nvidia": True,
+    },
 }
 
 DEFAULT_IMAGE = "bazzite"

@@ -114,6 +114,16 @@ EXPECTED_VARIANTS = {
         "nvidia_base": "bazzite-deck", "nvidia_flavor": "nvidia-open", "install_nvidia": True,
         "kernel_flavor": "ogc", "kernel_version": KERNEL,
     },
+    "bazzite-niri": {
+        "base_image_name": "base", "container_target": "bazzite",
+        "nvidia_base": "bazzite", "nvidia_flavor": "nvidia-open", "install_nvidia": False,
+        "kernel_flavor": "ogc", "kernel_version": KERNEL,
+    },
+    "bazzite-niri-nvidia": {
+        "base_image_name": "base", "container_target": "bazzite",
+        "nvidia_base": "bazzite", "nvidia_flavor": "nvidia-open", "install_nvidia": True,
+        "kernel_flavor": "ogc", "kernel_version": KERNEL,
+    },
 }
 
 

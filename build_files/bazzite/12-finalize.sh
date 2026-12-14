@@ -156,7 +156,9 @@ curl --fail --retry 3 --retry-all-errors -Lo /etc/flatpak/remotes.d/flathub.flat
 
 # -- Configure systemd services --
 echo "==> Configuring systemd services..."
-systemctl enable brew-setup.service
+if [[ "${BASE_IMAGE_NAME}" != "base" ]]; then
+    systemctl enable brew-setup.service
+fi
 systemctl disable fw-fanctrl.service
 systemctl disable scx_loader.service
 systemctl enable input-remapper.service
