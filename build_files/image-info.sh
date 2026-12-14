@@ -40,6 +40,7 @@ EOF
 # can carry over to the new `os-release` file.
 # shellcheck disable=SC1091
 source /usr/lib/os-release
+VARIANT="${VARIANT:-Niri}"
 
 # Rewrite os-release fields to reflect the Bazzite branding and identity.
 tee /usr/lib/os-release <<EOF
